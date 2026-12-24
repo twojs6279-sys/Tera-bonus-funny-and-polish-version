@@ -1,0 +1,17 @@
+Animowane figury przed niebieskim ekranem
+
+Rozpakuj cały ZIP. Uruchom START.cmd w głównym folderze na Windowsie z Pythonem 3.
+Pliki Prank.py i ksztalty.py muszą pozostać razem.
+
+Tak    Paint (4,5 s), figury (4 s), symulacja niebieskiego ekranu (6 s).
+Nie    Oryginalna animacja anulowania.
+Esc lub kliknięcie podczas animacji figur albo niebieskiego ekranu kończy pokaz.
+Paint pozostaje otwarty. Rysunek powstaje w pliku TeraBonus-*.bmp w %TEMP%.
+Jeśli uruchomienie Paint się nie powiedzie, program pokaże tekst w oknie.
+
+W ksztalty.py możesz zmienić czas efektu, ustawiając SECONDS na liczbę sekund.
+Folder Oryginal zawiera niezmienioną kopię przesłanego kodu bez nowych figur.
+
+ZBUDUJ_EXE.cmd opcjonalnie tworzy samodzielny plik TeraBonus.exe w tym folderze.
+Potrzebuje internetu, żeby pobrać PyInstaller do tymczasowego środowiska Pythona.
+Jeśli masz już starszy plik EXE, rozpakuj nowy ZIP do osobnego folderu.
